@@ -17,7 +17,18 @@ class Program
             string csvContent = File.ReadAllText(filePath);
             XPTable xpTable = new XPTable(csvContent);
             PlayerXPSystem playerXPSystem = new PlayerXPSystem(xpTable);
-            playerXPSystem.GainXP(5500); // Gain 150 XP at a time
+
+            // Reward player with XP for each task
+            playerXPSystem.RewardXPForTask("Easy");
+            playerXPSystem.RewardXPForTask("Easy");
+            playerXPSystem.RewardXPForTask("Easy");
+            playerXPSystem.RewardXPForTask("Easy");
+            playerXPSystem.RewardXPForTask("Moderate");
+            playerXPSystem.RewardXPForTask("Moderate");
+            playerXPSystem.RewardXPForTask("Moderate");
+            playerXPSystem.RewardXPForTask("Hard");
+            playerXPSystem.RewardXPForTask("Hard");
+
             Console.WriteLine($"Current Level: {playerXPSystem.CurrentLevel}, Current XP: {playerXPSystem.CurrentXP}, XP to Next Level: {playerXPSystem.XPToNextLevel}");
         }
         catch (Exception ex)

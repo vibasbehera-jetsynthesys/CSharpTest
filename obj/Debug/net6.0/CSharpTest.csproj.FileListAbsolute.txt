@@ -12,3 +12,4 @@
 /Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.pdb
 /Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.genruntimeconfig.cache
 /Users/vibas.behara/CSharpTest/obj/Debug/net6.0/ref/CSharpTest.dll
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.sourcelink.json

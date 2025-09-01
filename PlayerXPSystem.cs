@@ -1,14 +1,20 @@
+using System.Collections.Generic;
+using System;
+using System.IO;
+
 public class PlayerXPSystem
 {
     private int _currentXP;
     private int _currentLevel;
     private XPTable _xpTable;
+    private Dictionary<string, int> _taskXPValues;
 
     public PlayerXPSystem(XPTable xpTable)
     {
         _currentXP = 0;
         _currentLevel = 1;
         _xpTable = xpTable;
+        LoadTaskXPValues();
     }
 
     public void GainXP(int xp)
@@ -25,6 +31,31 @@ public class PlayerXPSystem
                 _currentLevel = _xpTable.Levels.Count;
                 _currentXP = 0; // No more XP can be gained
             }
+        }
+    }
+
+    public void RewardXPForTask(string taskCategory)
+    {
+        if (_taskXPValues.TryGetValue(taskCategory, out int xp))
+        {
+            GainXP(xp);
+        }
+        else
+        {
+            throw new ArgumentException("Invalid task category");
+        }
+    }
+
+    private void LoadTaskXPValues()
+    {
+        var path = "Assets/Resources/TaskXPValues.csv";
+        var lines = File.ReadAllLines(path);
+        _taskXPValues = new Dictionary<string, int>();
+
+        for (int i = 1; i < lines.Length; i++)
+        {
+            var parts = lines[i].Split(',');
+            _taskXPValues[parts[0]] = int.Parse(parts[1]);
         }
     }
 
