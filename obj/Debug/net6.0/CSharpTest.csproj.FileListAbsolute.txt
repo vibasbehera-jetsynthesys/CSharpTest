@@ -1,0 +1,14 @@
+/Users/vibas.behara/CSharpTest/bin/Debug/net6.0/CSharpTest
+/Users/vibas.behara/CSharpTest/bin/Debug/net6.0/CSharpTest.deps.json
+/Users/vibas.behara/CSharpTest/bin/Debug/net6.0/CSharpTest.runtimeconfig.json
+/Users/vibas.behara/CSharpTest/bin/Debug/net6.0/CSharpTest.dll
+/Users/vibas.behara/CSharpTest/bin/Debug/net6.0/CSharpTest.pdb
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.AssemblyInfoInputs.cache
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.AssemblyInfo.cs
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.csproj.CoreCompileInputs.cache
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.dll
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/refint/CSharpTest.dll
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.pdb
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/CSharpTest.genruntimeconfig.cache
+/Users/vibas.behara/CSharpTest/obj/Debug/net6.0/ref/CSharpTest.dll
