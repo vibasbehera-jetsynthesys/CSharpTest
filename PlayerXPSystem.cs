@@ -1,5 +1,5 @@
-using System.Collections.Generic;
 using System;
+using System.Collections.Generic;
 using System.IO;
 
 public class PlayerXPSystem
@@ -61,5 +61,8 @@ public class PlayerXPSystem
 
     public int CurrentLevel => _currentLevel;
     public int CurrentXP => _currentXP;
-    public int XPToNextLevel => _currentLevel < _xpTable.Levels.Count ? _xpTable.Levels[_currentLevel - 1].XPToNextLevel : 0;
+    public int XPToNextLevel =>
+        _currentLevel < _xpTable.Levels.Count
+            ? _xpTable.Levels[_currentLevel - 1].XPToNextLevel
+            : 0;
 }

@@ -29,7 +29,11 @@ class Program
             playerXPSystem.RewardXPForTask("Hard");
             playerXPSystem.RewardXPForTask("Hard");
 
-            Console.WriteLine($"Current Level: {playerXPSystem.CurrentLevel}, Current XP: {playerXPSystem.CurrentXP}, XP to Next Level: {playerXPSystem.XPToNextLevel}");
+            Console.WriteLine(
+                $"Current Level: {playerXPSystem.CurrentLevel},"
+                    + $"Current XP: {playerXPSystem.CurrentXP},"
+                    + $"XP to Next Level: {playerXPSystem.XPToNextLevel}"
+            );
         }
         catch (Exception ex)
         {

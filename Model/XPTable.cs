@@ -21,10 +21,7 @@ public class XPTable
         {
             string[] row = data[i].Split(',');
 
-            var entry = new LevelXPData(
-                int.Parse(row[0]),
-                int.Parse(row[1])
-            );
+            var entry = new LevelXPData(int.Parse(row[0]), int.Parse(row[1]));
 
             Levels.Add(entry);
         }
